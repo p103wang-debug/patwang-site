@@ -148,11 +148,13 @@
     .band { height: 84px; }
     .hero { padding: 24px 0 80px; }
     section { padding: 80px 0; }
-    .area-list, .featured, .shorts { grid-template-columns: 1fr; }
+    .area-list, .featured { grid-template-columns: 1fr; }
     .about .wrap { grid-template-columns: 1fr; gap: 40px; }
     .portrait { max-width: 280px; margin: 0 auto; width: 100%; }
     .steps { grid-template-columns: 1fr; gap: 36px; }
-    .shorts { margin-top: 56px; }
+    .shorts { margin: 56px -24px 0; padding: 0 24px 8px; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; }
+    .short { flex: 0 0 78%; scroll-snap-align: start; padding: 22px; }
+    .short blockquote { font-size: 16px; }
   }
   @media (max-width: 420px) { nav .btn { padding: 9px 16px; font-size: 14px; } .brand span { display: none; } }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
@@ -170,7 +172,7 @@
       <a href="#who">How I help</a>
       <a href="#testimonials">Testimonials</a>
       <a href="#about">About</a>
-      <a class="btn" href="#book">Book a call</a>
+      <a class="btn" href="#book">Let's talk</a>
     </nav>
   </div>
 </header>
@@ -190,10 +192,10 @@
 
   <section class="hero" aria-label="Introduction">
     <div class="wrap">
-      <h1>Build a life and career you actually like.</h1>
+      <h1>Build a career and life you can smile and laugh with.</h1>
       <p class="lede">One-on-one coaching for people who feel stuck, unsure, or held back, at work and beyond. Your career and your life are connected, so we work on both.</p>
-      <a class="btn" href="#book">Book a call</a>
-      <p class="note">60-minute session, scheduled online.</p>
+      <a class="btn" href="#book">Start with a 20-minute chat</a>
+      <p class="note">A relaxed conversation, no pressure.</p>
     </div>
   </section>
 
@@ -283,10 +285,10 @@
       </div>
       <div>
         <h2>Hi, I'm Patrick.</h2>
-        <p>I started my career in audit at Deloitte, first in Shanghai and then in San Diego. I learned how to ask the questions that get past the surface and find what's actually going on.</p>
-        <p>Today I teach accounting at Southwestern College and coach people through the moments where work and life collide: hard decisions, difficult relationships, and big transitions.</p>
-        <p>I won't hand you a script. I'll ask the questions that help you find your own answers, and make sure you leave every session with a clear next step.</p>
-        <p class="credentials">CPA · MPAc, UC Irvine · Former Deloitte auditor</p>
+        <p>From CPA and consulting to teaching, coaching, and acting, I've found meaning in each step. I moved to a new country and made career changes other people thought were crazy. They weren't always easy or clear at the start.</p>
+        <p>During my graduate studies at UCLA, working with a coach changed how I made those decisions. With help on direction and courage, plus my own focused action, each change led me somewhere that feels like mine.</p>
+        <p>I want to carry that forward. I'm a trained coach, an educator, and a longtime mentor, and I care about how people grow, at work and in life. Whatever point you're at, we'll work out what matters to you, find the clarity and confidence to decide, and take the next step together.</p>
+        <p class="credentials">Trained coach · Educator · Mentor</p>
       </div>
     </div>
   </section>
@@ -297,8 +299,8 @@
       <p class="sub">Simple, and at your pace.</p>
       <ol class="steps">
         <li>
-          <h3>Book a call</h3>
-          <p>A 60-minute conversation about where you are and what you want to change.</p>
+          <h3>Start with a chat</h3>
+          <p>A relaxed 20-minute conversation about where you are and what you'd like to change.</p>
         </li>
         <li>
           <h3>Pick a plan</h3>
@@ -314,8 +316,8 @@
 
   <section class="book" id="book">
     <div class="wrap">
-      <h2>Book a call</h2>
-      <p class="sub">Pick a time that works for you. You'll get a confirmation email with the meeting link.</p>
+      <h2>Let's talk</h2>
+      <p class="sub">Pick a time for a 20-minute intro chat. You'll get a confirmation email with the meeting link.</p>
       <div id="calendly" data-url="https://calendly.com/p1wang/60min"></div>
     </div>
   </section>
@@ -325,7 +327,7 @@
       <h2 id="contact-title">Get in touch</h2>
       <ul>
         <li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#1F2430" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:p103wang@gmail.com">p103wang@gmail.com</a></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#1F2430" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></svg><a href="#book">Book a call</a></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#1F2430" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></svg><a href="#book">Schedule a chat</a></li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true" fill="#1F2430"><path d="M4.5 9h3v11h-3zM6 3.5a1.75 1.75 0 1 1 0 3.5 1.75 1.75 0 0 1 0-3.5zM10 9h2.9v1.5h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.6V20h-3v-5.6c0-1.34-.02-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96V20H10z"/></svg><a href="https://www.linkedin.com/in/pnwang/" rel="noopener">Connect on LinkedIn</a></li>
       </ul>
     </div>
